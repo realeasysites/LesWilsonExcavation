@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Leads | Les Wilson &amp; Sons</title>
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="stylesheet" href="/admin-assets/admin.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="bar__brand"><img src="/img/favicon.png" alt="" width="64" height="64"><b>Les Wilson &amp; Sons</b><span>Leads</span></div>
+    <div class="bar__actions">
+      <a href="/api/admin/leads.csv" class="ghost">Export CSV</a>
+      <a href="/" class="ghost" target="_blank" rel="noopener">View site</a>
+      <button id="logout" class="ghost">Sign out</button>
+    </div>
+  </header>
+
+  <main class="dash">
+    <section class="stats" id="stats"></section>
+    <div class="tools">
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <input type="search" id="search" placeholder="Search name, phone, town, details...">
+    </div>
+    <section id="list" class="list" aria-live="polite"></section>
+    <p class="empty" id="empty" hidden>No quote requests here yet.</p>
+  </main>
+
+  <script src="/admin-assets/dashboard.js" defer></script>
+</body>
+</html>

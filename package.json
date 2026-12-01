@@ -1,0 +1,21 @@
+{
+  "name": "les-wilson-and-sons",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Les Wilson & Sons website + lead dashboard (Real Easy Sites)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "compression": "^1.7.4",
+    "express": "^4.21.1",
+    "helmet": "^7.1.0",
+    "nodemailer": "^6.9.15"
+  }
+}
